@@ -4,6 +4,8 @@ Linux Mintのシステムトレイに表示されるアプリケーションラ�
 
 C++とGTK3、AppIndicatorを使用して実装されています。
 
+**リポジトリ**: https://github.com/watawatan1984/desktop-launcher
+
 ## 機能
 
 - システムトレイにアイコンを表示
@@ -21,7 +23,7 @@ C++とGTK3、AppIndicatorを使用して実装されています。
 
 ```bash
 # リポジトリをクローン
-git clone <repository-url> ~/.local/share/desktop-launcher
+git clone https://github.com/watawatan1984/desktop-launcher.git ~/.local/share/desktop-launcher
 cd ~/.local/share/desktop-launcher
 
 # ビルド
