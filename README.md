@@ -61,6 +61,25 @@ cp ~/.local/share/desktop-launcher/desktop-launcher-autostart.desktop ~/.config/
 
 メニューから「設定を開く」を選択するか、直接編集してください。
 
+**詳細な設定方法**: [APP_SETUP_GUIDE.md](APP_SETUP_GUIDE.md) を参照してください。
+
+#### 簡単な例
+
+```json
+[
+  {
+    "name": "VS Code",
+    "command": "code",
+    "icon": "code"
+  },
+  {
+    "name": "マイスクリプト",
+    "command": "python3 /home/wata/scripts/myapp.py",
+    "icon": "text-x-python"
+  }
+]
+```
+
 ### トレイアイコンの確認
 
 ```bash
