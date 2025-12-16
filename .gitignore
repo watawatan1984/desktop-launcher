@@ -1,0 +1,24 @@
+# ビルド成果物
+launcher
+*.o
+*.so
+*.a
+
+# エディタ関連
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# システムファイル
+.DS_Store
+Thumbs.db
+
+# ログファイル
+*.log
+
+# 一時ファイル
+*.tmp
+*.bak
+
